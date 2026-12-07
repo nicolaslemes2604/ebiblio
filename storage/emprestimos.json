@@ -1,0 +1,17 @@
+[
+    {
+        "id" : 2,
+        "id_usuario": 2,
+        "id_livro": 1,
+        "data_emprestimo": "2026-11-01",
+        "data_devolucao": "2026-11-07"
+    },
+    {
+        "id" : 2,
+        "id_usuario": 2,
+        "id_livro": 2,
+        "data_emprestimo": "2026-11-01",
+        "data_devolucao": "2026-11-07"
+        
+    }
+]

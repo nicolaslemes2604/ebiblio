@@ -1,0 +1,27 @@
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 2rem;
+  background-color: var(--primaria);
+  border-top: 1px solid var(--borda);
+  color: var(--texto-secundario);
+  font-size: 0.9rem;
+  margin-top: auto;
+}
+
+footer > nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+footer a {
+  color: var(--texto-secundario);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+footer a:hover {
+  color: var(--destaque);
+}

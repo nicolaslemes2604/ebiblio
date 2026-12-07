@@ -1,0 +1,74 @@
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  background-color: var(--primaria);
+  border-bottom: 1px solid var(--borda);
+  position: relative;
+  height: 64px;
+}
+
+header #options {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  z-index: 2;
+}
+
+header h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--texto-secundario);
+  letter-spacing: -0.5px;
+}
+
+header #options .btn {
+  background-color: var(--primaria);
+  border: none;
+  cursor: pointer;
+  color: var(--texto-secundario);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+header #options .btn--close {
+  background-color: transparent;
+  color: var(--primaria);
+}
+
+header .btn:hover {
+  background-color: var(--destaque) !important;
+  color: var(--texto-destaque) !important;
+}
+
+header #form_buscar {
+  display: none;
+  align-items: center;
+  background-color: var(--fundo-secundario);
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+}
+
+header #form_buscar[data-open="true"] {
+  display: flex;
+}
+
+header #input_buscar {
+  border: none;
+  background: transparent;
+  outline: none;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.9rem;
+  color: var(--texto-principal);
+  width: 180px;
+}

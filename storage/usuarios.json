@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "nome": "Administrador",
+        "email": "admin@ebiblio.com",
+        "senha": "$2y$10$k7Eeb0ZWJCjX9OWB6GxlU.6NJTQf87BkjlfaYZ8nU4DidxF76Bvlu",
+        "tipo": "adm"
+    },
+    {
+        "id": 2,
+        "nome": "Leitor Comum",
+        "email": "leitor@ebiblio.com",
+        "senha": "$2y$10$k7Eeb0ZWJCjX9OWB6GxlU.6NJTQf87BkjlfaYZ8nU4DidxF76Bvlu",
+        "tipo": "comum"
+    },
+    {
+        "id": 3,
+        "nome": "Gustavo",
+        "email": "leitor2@ebiblio.com",
+        "senha": "$2y$10$JrDy.ndfpV7h8VKdiopF6O7wMv\/aaJSJ2nkW6.yCC6FcWGZjUIUeC",
+        "tipo": "comum"
+    },
+    {
+        "id": 4,
+        "nome": "Lucas",
+        "email": "leitor_233@ebiblio.com",
+        "senha": "$2y$10$fADdLv.wrTnBpJL6h0VQsuTBPcjfhbhjkxFvIrY1QvJFD.FzBCzCK",
+        "tipo": "comum"
+    },
+    {
+        "id": 5,
+        "nome": "Pedro",
+        "email": "pedro@ebiblio.com",
+        "senha": "$2y$10$gCLmF13yLKL4ipldB3sUb..8nzuMqREYzoxzoj2stNWiJzxvjpZ16",
+        "tipo": "comum"
+    },
+    {
+        "id": 6,
+        "nome": "Manuela",
+        "email": "manu@ebiblio.com",
+        "senha": "$2y$10$AQyCW5swmmbjSKLrnqjgJe9QqyvcBc1RhT5wHdOisLBDqrdij1Ray",
+        "tipo": "comum"
+    },
+    {
+        "id": 7,
+        "nome": "Nicolas",
+        "email": "nicolas@ebiblio.com",
+        "senha": "$2y$10$djTwAIta5n6O1KmeTWEA0ObsKY7gKi8B4GeD0dKs9Ceozl3gqIFSW",
+        "tipo": "comum"
+    }
+]

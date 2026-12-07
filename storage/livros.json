@@ -1,0 +1,26 @@
+[
+    {
+        "id": 10,
+        "titulo": "O Alienista",
+        "autor": "Machado de Assis",
+        "categoria": "Romance"
+    },
+    {
+        "id": 11,
+        "titulo": "Esaú e Jacó",
+        "autor": "Machado de Assis",
+        "categoria": "Romance"
+    },
+    {
+        "id": 12,
+        "titulo": "Orlando",
+        "autor": "Virginia Woolf",
+        "categoria": "Romance"
+    },
+    {
+        "id": 13,
+        "titulo": "Senhor dos Anéis",
+        "autor": "Tolkien",
+        "categoria": "Fantasia"
+    }
+]

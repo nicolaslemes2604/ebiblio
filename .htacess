@@ -1,0 +1,13 @@
+RewriteEngine On
+
+RewriteRule ^$ public/index.php [L]
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteCond %{DOCUMENT_ROOT}/biblioteca/public/$1.php -f
+RewriteRule ^([^/]+)/?$ public/$1.php [L]
+
+RewriteCond %{DOCUMENT_ROOT}/biblioteca/public/$1 -f
+RewriteRule ^(.*)$ public/$1 [L]
