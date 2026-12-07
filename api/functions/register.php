@@ -32,21 +32,15 @@ if ($senha !== $senha2) {
 $user = new User();
 $cadastro = $user->adicionar($nome, $email, $senha);
 
-if (!$cadastro) {
-    http_response_code(409);
+if (!$cadastro['sucesso']) {
+    http_response_code(400);
 
-    echo json_encode([
-        'codigo' => 'EMAIL_EXISTENTE',
-        'mensagem' => 'E-mail já cadastrado.'
-    ]);
+    echo json_encode($cadastro);
     exit;
 }
 
 http_response_code(200);
-
-echo json_encode([
-    'mensagem' => 'Cadastro realizada com sucesso!'
-]);
+echo json_encode($cadastro);
 
 
 ?>

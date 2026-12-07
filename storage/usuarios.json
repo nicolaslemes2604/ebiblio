@@ -47,5 +47,12 @@
         "email": "nicolas@ebiblio.com",
         "senha": "$2y$10$djTwAIta5n6O1KmeTWEA0ObsKY7gKi8B4GeD0dKs9Ceozl3gqIFSW",
         "tipo": "comum"
+    },
+    {
+        "id": 8,
+        "nome": "Nicolas",
+        "email": "nico@ebiblio.com",
+        "senha": "$2y$10$Yg09vqeTOUAnQe4UzuMROuZ9JXGk3iFOfuWNtfjEaYWnYJlLRpHhm",
+        "tipo": "comum"
     }
 ]

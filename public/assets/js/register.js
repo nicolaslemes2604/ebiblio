@@ -8,11 +8,6 @@ formRegister.addEventListener("submit", async (e) => {
     body: new FormData(e.target),
   });
   const resultado = await resposta.json();
-  if (resposta.ok) {
-    mensagem.style.display = "block";
-    mensagem.innerText = resultado.mensagem;
-  } else {
-    // window.location.href = "index.php";
-    console.error("Erro na requisição");
-  }
+  mensagem.style.display = "block";
+  mensagem.innerText = resultado.mensagem;
 });

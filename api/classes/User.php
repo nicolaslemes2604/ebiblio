@@ -38,10 +38,14 @@ class User
     return null;
   }
 
-  public function adicionar(string $nome, string $email, string $senha, string $tipo = 'comum'): bool
+  public function adicionar(string $nome, string $email, string $senha, string $tipo = 'comum'): array
   {
-    if ($this->buscarPorEmail($email) !== null) {
-      return false;
+
+    if ($this->buscarPorEmail($email) !== null || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+      return ['sucesso' => false, 'mensagem' => 'Formato de email inválido.'];
+    }
+    if (!strlen($senha) >= 8 || trim($senha) === '') {
+      return ['sucesso' => false, 'mensagem' => 'Senha inválida. Senha deve conter mais de 8 caracteres.'];
     }
 
     $usuarios = $this->listarTodos();
@@ -57,7 +61,7 @@ class User
     ];
 
     $this->salvar($usuarios);
-    return true;
+    return ['sucesso' => true, 'mensagem' => 'Usuário cadastrado com sucesso.'];
   }
 
   public function editar(int $id, string $nome, string $email, string $tipo, ?string $novaSenha = null): void
